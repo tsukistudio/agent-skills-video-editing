@@ -1,0 +1,8 @@
+name: "reference_first_video_production"
+title: "Reference First Video, 3D, and Ad Creative Production"
+description: "Produce a reference based animated, 3D scene or still, HUD or map overlay, storytelling, AI generated UGC, or product ad video with a preview gate before the full render or credit spend, for use when likeness, realism, a talking person, captions, or real subject motion matters."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
