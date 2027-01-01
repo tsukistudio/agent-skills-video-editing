@@ -1,8 +1,3 @@
----
-name: reference_first_video_production
-description: Workflow reference-first untuk produksi video, 3D, dan ad creative: cari dan baca 1-3 skill paling spesifik dulu sebelum membangun apa pun.
----
-
 # Reference First Video, 3D, and Ad Creative Production
 
 ## Pick the relevant skills and actually follow them
@@ -47,7 +42,23 @@ description: Workflow reference-first untuk produksi video, 3D, dan ad creative:
 
 - Treat animation as the subject moving, through rigged parts, cutout layers, or keyframes. Camera zoom and pan over still images is a motion storyboard, and it must be labeled and approved as that, never delivered as animation.
 
+- Prove motion with an animated preview, never with stills. Approval of a background, character sheet, or contact sheet approves only that still, so ask separately whether the movement itself passes before any full render.
+
+- Write the preview as acting verbs taken from the script beats, such as walking in, pointing at the object being explained, lifting, pouring, crouching, or digging, and show each verb in the preview. Bobbing in place, sliding a cutout across the scene, crossfading panels, and swapping facial expressions are not acting, however polished the stills look.
+
+- Check the preview frames yourself before sending it. Pull frames across the clip and confirm the poses differ clearly from beat to beat, the limbs bend at joints, and the timing holds key poses then moves quickly with anticipation and follow through instead of interpolating evenly between poses. If the frames read as near identical, fix the motion before the user has to say so.
+
+- Judge character scale against the set, not the frame alone. The figure must stay readable and expressive while remaining believable beside doors, roofs, furniture, and props, so shrink or grow it when it towers over the set or shrinks into it, and recheck after any size change.
+
+- Give the environment the same quality pass as the character once the form has passed. A detailed figure in front of a flat placeholder house, floating props, or an empty background still reads as unfinished, so the motion preview carries finished set dressing, depth, shadows, and the moving elements the script explains, such as flowing water, rising levels, or growing plants.
+
+- Replace the character when it cannot articulate. If a detailed or 3D host can only bob and change expression, switch early to a simpler jointed figure that can act and keep only simple identity markers, because movement quality outranks preserving a character that cannot move.
+
 - Include a short narration sample in the preview when voice carries the piece. Check pace and tone against the planned duration before generating the full track, and match the voice to any established persona in memory or identity, including gender, age impression, accent leaning, and naturalness, instead of sending a default voice first.
+
+- Check memory for a rejected narration provider before choosing one, and do not route the voice through a provider the user has already refused, including one refused for repeated approval prompts. State the provider and voice in the plan so a wrong route is caught before generation, not after.
+
+- Make the sample sound like speech, not a readout. Write breath pauses into the script with punctuation, slow the pace when the take sounds rushed or synthetic, keep the script language and wording exactly as approved, and get the sample approved before generating the full track.
 
 - Generate the full narration before locking the timeline, and measure its exact duration from the audio file. Set the video duration to fit the whole narration plus a short tail, and never trim the track or the render so speech ends mid sentence.
 
@@ -103,7 +114,7 @@ description: Workflow reference-first untuk produksi video, 3D, dan ad creative:
 
 ## Available connectors
 
-- [ElevenLabs](/opt/hatch/connectors/elevenlabs/CONNECTOR.md) for narration and voice work when the user asks for it.
+- [ElevenLabs](/opt/hatch/connectors/elevenlabs/CONNECTOR.md) for narration and voice work only when the user asks for it and has not rejected that provider in memory.
 
 - [Google Drive](/opt/hatch/connectors/google_drive/CONNECTOR.md) for reference material the user keeps there and for delivering finished videos.
 

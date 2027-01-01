@@ -217,7 +217,7 @@ diubah.
   caption bakar tetap lewat `short-form-ffmpeg-cookbook`, gaya caption
   lihat `caption-styles`. Untuk video panjang jadi Shorts otomatis, itu
   wilayah `neonclipping`. Hasil edit tetap melewati gerbang review user
-  sebelum upload, sama seperti aturan konten channel edukasi.
+  sebelum upload, sama seperti aturan konten Tsuki Studio.
 
 ## Pembeda dari skill mirip (2026-12-31)
 Pembeda: skill ini mengedit footage asli jadi cut bersih dengan kode (HyperFrames/Remotion). Routing memilih layanan edit ada di `varg-video-editing`; katalog edit bernama ada di `varg-video-edit-library`; resep FFmpeg pendek ada di `short-form-ffmpeg-cookbook`.

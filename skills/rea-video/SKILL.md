@@ -54,7 +54,7 @@ bukan renderer: ia tidak menghasilkan video jadi.
 - Hasil bedah shot kode/template diteruskan ke `remotion` atau
   `hyperframes`; shot 3D/animasi ke `blender-animation` (bekas `animation`, lihat references/merged-animation.md di skill itu)/`threejs-animatic`;
   kebutuhan caption ke `caption-styles`.
-- Cocok untuk riset format viral sebelum produksi brand produk/Tsuki
+- Cocok untuk riset format viral sebelum produksi KinanFresh/Tsuki
   Studio: bedah dulu struktur hook, cut, dan audionya, baru buat versi
   sendiri — jangan menyalin materi berhak cipta mentah-mentah.
 - Bukan pengganti skill tetangga: `find-movie-clips` mencari klip adegan film/TV sebagai referensi, `varg-ad-library-remix` membedah iklan kompetitor yang menang jadi angle iklan sendiri, dan `scene-recast-video` me-remake adegan dengan cast baru lewat model video. rea-video unik di analisis forensik per shot (asal shot: syuting/AI/3D/kode) plus rencana remake-nya, tanpa menghasilkan video jadi.

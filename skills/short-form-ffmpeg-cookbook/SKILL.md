@@ -129,5 +129,10 @@ terakhir pipeline (visual + voiceover + musik + caption jadi satu MP4).
   bergantung padanya.
 - `hyperframes` dan `remotion` memakai FFmpeg sebagai encoder akhir;
   `neonclipping` membutuhkannya untuk render/ekspor. Tahap gabung final
-  semua aset (visual `comfyui`, suara asisten, lagu `ace-music`, klip
+  semua aset (visual `comfyui`, suara Kunti, lagu `ace-music`, klip
   `neonclipping`) bermuara di skill ini.
+
+
+## Bab hasil gabungan (konsolidasi 2027-01-01)
+
+- `ecommerce-video-edit` → `references/merged-ecommerce-video-edit.md`

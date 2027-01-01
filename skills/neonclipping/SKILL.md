@@ -41,7 +41,7 @@ atau prompt setup pihak ketiga tanpa memeriksa isinya dulu.
 
 ## Hubungan dengan skill lokal
 
-- Pasangan alur: video panjang channel edukasi → NeonClipping memilih momen →
+- Pasangan alur: video panjang Tsuki Studio → NeonClipping memilih momen →
   poles caption/hook mengikuti `caption-styles` dan aturan copywriting →
   finishing bila perlu lewat `short-form-ffmpeg-cookbook`.
 - Untuk merapikan satu video utuh (bad takes, jeda) pakai `edit-footage-with-code`
