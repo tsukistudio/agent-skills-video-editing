@@ -16,7 +16,7 @@
 
 - State the quality ceiling before starting, in concrete terms such as procedural code rather than filmed footage, stylized rather than photoreal, paper cutout rather than studio animation, or an animated still rather than a talking person. Let the user accept that ceiling or change the route before work begins.
 
-- Never silently downgrade for speed. Rendering below the agreed resolution and upscaling, turning shadows off, dropping detail, or shortening the piece needs the user's approval first, with the tradeoff stated.
+- Never silently downgrade for speed. Render at the agreed resolution natively, such as full 1080 by 1920 for a vertical short, and get the user's approval first, with the tradeoff stated, before rendering below it and upscaling, turning shadows off, dropping detail, or shortening the piece.
 
 ## Build from references, not invention
 
@@ -31,6 +31,10 @@
 - Match the tool to the reference core technique before committing. True 3D camera and subject movement is not reproduced by flat 2D drawing code, and a sculpted organic subject is not reproduced by assembling primitives. When the available tool cannot carry the core, stop before the full build and offer a ready-made model, an image or video generator from the reference, or an explicitly stylized version for the user to choose.
 
 - Confirm the full brief in one pass before production. Cover the parts that apply, such as duration, aspect ratio and placement, frame rate, script and call to action, captions, narration provider and language, music, credit or cost budget, delivery destination, and which parts move, so none of them is guessed mid render.
+
+- Lock an approved series format in a concept reference file before making the next episode. Record the shot structure, stage order, camera pattern, overlays and labels, subtitle style, narration and sound design, resolution, and ending, then build each new episode from that file instead of reinventing the format. Store the reference where the user asks, and re-read it at the start of every episode in the series.
+
+- Keep the camera pattern from the concept reference consistent across stages. When the format calls for moving in on each stage, move in smoothly, hold while the stage plays, move back out to the wide view, then move in on the next stage. Keep a final recap or overview wide and steady so every element and its label can be read at once.
 
 ## Pass a preview gate before the full render
 
@@ -48,13 +52,15 @@
 
 - Check the preview frames yourself before sending it. Pull frames across the clip and confirm the poses differ clearly from beat to beat, the limbs bend at joints, and the timing holds key poses then moves quickly with anticipation and follow through instead of interpolating evenly between poses. If the frames read as near identical, fix the motion before the user has to say so.
 
+- Test readability with the sound off and the captions hidden. A viewer must be able to tell what the subject is doing at each beat from the gesture, the moving elements, and the stage change alone. Numbered captions that explain each beat are not a fix for unreadable action, so repair the gesture and animation instead. Short labels that name an element in a recap are different, since they identify parts rather than explain the action.
+
 - Judge character scale against the set, not the frame alone. The figure must stay readable and expressive while remaining believable beside doors, roofs, furniture, and props, so shrink or grow it when it towers over the set or shrinks into it, and recheck after any size change.
 
 - Give the environment the same quality pass as the character once the form has passed. A detailed figure in front of a flat placeholder house, floating props, or an empty background still reads as unfinished, so the motion preview carries finished set dressing, depth, shadows, and the moving elements the script explains, such as flowing water, rising levels, or growing plants.
 
 - Replace the character when it cannot articulate. If a detailed or 3D host can only bob and change expression, switch early to a simpler jointed figure that can act and keep only simple identity markers, because movement quality outranks preserving a character that cannot move.
 
-- Include a short narration sample in the preview when voice carries the piece. Check pace and tone against the planned duration before generating the full track, and match the voice to any established persona in memory or identity, including gender, age impression, accent leaning, and naturalness, instead of sending a default voice first.
+- Put a short narration sample inside the preview file itself when voice carries the piece, not in a separate sample the user has to imagine over the picture. Match the voice to any established persona in memory or identity, including gender, age impression, accent leaning, and naturalness, instead of sending a default voice first, and check pace and tone against the planned duration before generating the full track. Probe the preview file before sending it and confirm it carries an audible audio stream with the narration, plus music and sound effects when the final piece has them, with effects under the narration so speech remains clear. A silent preview fails the gate even when the picture is right.
 
 - Check memory for a rejected narration provider before choosing one, and do not route the voice through a provider the user has already refused, including one refused for repeated approval prompts. State the provider and voice in the plan so a wrong route is caught before generation, not after.
 
@@ -95,6 +101,14 @@
 ## Render, report, and deliver
 
 - Choose the render route up front and say where the work runs, such as a connected GPU service for heavy frames or the local machine for light ones. Do not imply rendering has started while the scene is still being built.
+
+- Start on the agreed route from the first frame. When memory or the brief says heavy renders run on a GPU service, do not start locally and move later after the user notices the wait.
+
+- Verify the signed in account on the render service before uploading a bundle or starting a render, and compare it with the account the brief names. Stop and report on a mismatch or an unreadable identity, because rendering under the wrong account wastes the queue and can strand the output where the user cannot reach it. Carry the exact account into every delegate brief with the same stop rule.
+
+- Prove the transfer path before building a batch around it. Upload the first scene bundle to the render service and confirm it arrives and opens before generating the rest of the batch, so a blocked upload is reported while one item is waiting rather than after several are queued behind it.
+
+- Keep render service credentials out of chat, scripts, commands, and logs. When the user offers an API key for a GPU rental or render service, route it through the secure credential flow instead of pasting it into an install command.
 
 - Give a time estimate before starting long work, as a range with what it depends on, and update it plainly when it slips. The user should not have to ask how many minutes are left or how far the work has got.
 
